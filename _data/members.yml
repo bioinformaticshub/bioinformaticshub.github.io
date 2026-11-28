@@ -30,6 +30,18 @@
 # above so that diffs stay readable.
 # ---------------------------------------------------------------------------
 
+- name: Grace Adeloye
+  github: GOA14
+  institution: Redeemers University
+  interests: Pathogen genomics / genomic surveillance, Genomics, Metagenomics / microbiome, Population and evolutionary genetics, Statistics and data visualisation, Open science and reproducibility
+  stage: MSc holder
+  title: Bioinformatician
+  location: Osun, Nigeria
+  email: adeloye6979@run.edu.ng
+  orcid: 0009-0006-1110-7067
+  linkedin: graceadeloye
+  joined: 2026-11-23
+
 - name: Umar Ahmad
   github: babasaraki
   institution: Institute of Genomics, Africa CDC
@@ -51,6 +63,14 @@
   orcid: 0009-0006-6179-2138
   linkedin: chinyere-john-nnah-07550740a
   joined: 2026-11-19
+
+- name: Kabirat Kamaldeen
+  github: kabeerah-1
+  institution: Al-Hikmah University
+  interests: Genomics
+  stage: Undergraduate student
+  location: Kwara Nigerian
+  joined: 2026-11-26
 
 - name: Moses Rundo Maciek
   github: moses-rundo
@@ -94,17 +114,14 @@
   joined: 2026-11-19
   about: I analyze drug safety information in the pharmacovigilance department of the pharmaceutical company where I work, i want to learn computational biology using bioinformatics
 
-- name: Muhammad Murtala Yusuf
-  github: mmyusufu
-  institution: Abdu Gusau Polytechnic Talata Mafara Zamfara state
-  interests: Genomics, Metagenomics / microbiome, Population and evolutionary genetics, Drug discovery / cheminformatics, Pathogen genomics / genomic surveillance, Phylogenetics and phylodynamics
-  stage: Faculty / Principal investigator
-  title: Lecturer
-  location: Katsina, Nigeria
-  email: mmyusuf013@gmail.com
-  orcid: 0009-0002-8258-8049
-  twitter: mmyusuf1
-  joined: 2026-11-22
+- name: David Usifo
+  github: usifodavid50-afk
+  institution: University of Limpopo
+  interests: Structural bioinformatics / molecular docking, 3rd Generation sequencing (ONT) and phylogeny
+  stage: Undergraduate student
+  location: Johannesburg, South Africa
+  email: usifodavid50@gmail.com
+  joined: 2026-11-24
 
 # --- Copy the block below, fill it in, and delete the leading "# " ----------
 # - name: Your Name
