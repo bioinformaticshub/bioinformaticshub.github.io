@@ -30,6 +30,18 @@
 # above so that diffs stay readable.
 # ---------------------------------------------------------------------------
 
+- name: Grace Adeloye
+  github: GOA14
+  institution: Redeemers University
+  interests: Pathogen genomics / genomic surveillance, Genomics, Metagenomics / microbiome, Population and evolutionary genetics, Statistics and data visualisation, Open science and reproducibility
+  stage: MSc holder
+  title: Bioinformatician
+  location: Osun, Nigeria
+  email: adeloye6979@run.edu.ng
+  orcid: 0009-0006-1110-7067
+  linkedin: graceadeloye
+  joined: 2026-11-23
+
 - name: Umar Ahmad
   github: babasaraki
   institution: Institute of Genomics, Africa CDC
@@ -50,6 +62,15 @@
   location: Ede
   email: faremi17793@run.edu.ng
   twitter: ayodejifaremi29
+- name: Etando Ayukafangha
+  github: Etando
+  institution: University of KwaZulu-Natal
+  interests: Genomics, Metagenomics / microbiome, Antimicrobial resistance (AMR), Variant analysis / WGS / WES, Statistics and data visualisation, Workflows (Nextflow / Snakemake / Galaxy), Databases and data management, Clinical bioinformatics
+  stage: Postdoctoral researcher
+  title: Research fellow
+  location: Durban South Africa
+  email: etta5013@gmail.com
+  orcid: 0000-0001-5678-4121
   joined: 2026-11-21
 
 - name: Chinyere John-Nnah
@@ -63,6 +84,14 @@
   linkedin: chinyere-john-nnah-07550740a
   joined: 2026-11-19
 
+- name: Kabirat Kamaldeen
+  github: kabeerah-1
+  institution: Al-Hikmah University
+  interests: Genomics
+  stage: Undergraduate student
+  location: Kwara Nigerian
+  joined: 2026-11-26
+
 - name: Moses Rundo Maciek
   github: moses-rundo
   institution: RAMAKRISHNA mission vivekananda centenary college
@@ -73,6 +102,18 @@
   email: mosesrundo@gmail.com
   joined: 2026-11-19
   about: I am interested in working in AMR surveillance, metagenomics, and other bioinformatics-related research, particularly in applying genomic data to understand infectious diseases and address public health challenges.
+
+- name: Cheikh Ahmed Tidiane MBENGUE
+  github: Bayecheik
+  institution: Universite Cheikh Anta Diop , Dakar
+  interests: Transcriptomics / RNA-Seq, Cancer genomics, Antimicrobial resistance (AMR), Structural bioinformatics / molecular docking, Drug discovery / cheminformatics, Machine learning / AI in biology, Programming (R / Python / Unix), Clinical bioinformatics
+  stage: MSc student
+  title: Other
+  location: Dakar, Senegal
+  email: cheikhahmetmbengue@gmail.com
+  website: https://Bayecheik.github.io
+  linkedin: cheikh-ahmed-tidiane-mbengue
+  joined: 2026-11-21
 
 - name: Ibrahim Mohammed
   github: ibrahimmohammed22398-hash
@@ -94,6 +135,18 @@
   linkedin: charles-obiorah-22b473240
   joined: 2026-11-20
 
+- name: Abdulghaniy Ridhwan
+  github: bioridhwan
+  institution: Redeemers University, Ede
+  interests: Genomics, Clinical bioinformatics
+  stage: MSc student
+  title: Laboratory scientist
+  location: Osun, Nigeria
+  email: ridhwanabdulghaniy@gmail.com
+  orcid: 0009-0000-6557-5145
+  linkedin: ridhwanopeyemi
+  joined: 2026-11-21
+
 - name: Michael Chidebelu Ugwueze
   github: Mickomick
   institution: Bells University Of Technology, otta
@@ -104,6 +157,15 @@
   email: micittechnology@gmail.com
   joined: 2026-11-19
   about: I analyze drug safety information in the pharmacovigilance department of the pharmaceutical company where I work, i want to learn computational biology using bioinformatics
+
+- name: David Usifo
+  github: usifodavid50-afk
+  institution: University of Limpopo
+  interests: Structural bioinformatics / molecular docking, 3rd Generation sequencing (ONT) and phylogeny
+  stage: Undergraduate student
+  location: Johannesburg, South Africa
+  email: usifodavid50@gmail.com
+  joined: 2026-11-24
 
 # --- Copy the block below, fill it in, and delete the leading "# " ----------
 # - name: Your Name
