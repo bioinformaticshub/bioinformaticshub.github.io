@@ -53,15 +53,6 @@
   twitter: babasaraky
   joined: 2016-01-01
 
-- name: AYODEJI Faremi
-  github: Ayodeji-29
-  institution: Redeemer’s university
-  interests: Population and evolutionary genetics, Genomics, Transcriptomics / RNA-Seq, Metagenomics / microbiome, Pathogen genomics / genomic surveillance, Variant analysis / WGS / WES, Cancer genomics, Biomarkers
-  stage: MSc holder
-  title: Laboratory scientist
-  location: Ede
-  email: faremi17793@run.edu.ng
-  twitter: ayodejifaremi29
 - name: Etando Ayukafangha
   github: Etando
   institution: University of KwaZulu-Natal
@@ -72,6 +63,24 @@
   email: etta5013@gmail.com
   orcid: 0000-0001-5678-4121
   joined: 2026-11-21
+
+- name: AYODEJI Faremi
+  github: Ayodeji-29
+  institution: Redeemer’s university
+  interests: Population and evolutionary genetics, Genomics, Transcriptomics / RNA-Seq, Metagenomics / microbiome, Pathogen genomics / genomic surveillance, Variant analysis / WGS / WES, Cancer genomics, Biomarkers
+  stage: MSc holder
+  title: Laboratory scientist
+  location: Ede
+  email: faremi17793@run.edu.ng
+  twitter: ayodejifaremi29
+
+- name: Muhammad Bello Ibrahim
+  github: Doctorx09
+  institution: Yobe state University
+  interests: Transcriptomics / RNA-Seq
+  stage: Undergraduate student
+  location: Yobe State
+  joined: 2026-11-29
 
 - name: Chinyere John-Nnah
   github: Chinyereee
