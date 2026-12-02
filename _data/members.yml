@@ -144,6 +144,17 @@
   linkedin: charles-obiorah-22b473240
   joined: 2026-11-20
 
+- name: Pascal Onaho
+  github: Onaho-Pascal
+  institution: University of Ibadan
+  interests: Genomics, Single-cell analysis, Transcriptomics / RNA-Seq, Systems biology / pathways and networks, Drug discovery / cheminformatics, Workflows (Nextflow / Snakemake / Galaxy), Programming (R / Python / Unix), Databases and data management
+  stage: MSc student
+  title: Graduate assistant
+  location: Ibadan, Nigeria
+  email: Pascalonaho@gmail.com
+  twitter: sentinelprince
+  joined: 2026-11-29
+
 - name: Abdulghaniy Ridhwan
   github: bioridhwan
   institution: Redeemers University, Ede
