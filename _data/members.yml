@@ -53,15 +53,6 @@
   twitter: babasaraky
   joined: 2016-01-01
 
-- name: AYODEJI Faremi
-  github: Ayodeji-29
-  institution: Redeemer’s university
-  interests: Population and evolutionary genetics, Genomics, Transcriptomics / RNA-Seq, Metagenomics / microbiome, Pathogen genomics / genomic surveillance, Variant analysis / WGS / WES, Cancer genomics, Biomarkers
-  stage: MSc holder
-  title: Laboratory scientist
-  location: Ede
-  email: faremi17793@run.edu.ng
-  twitter: ayodejifaremi29
 - name: Etando Ayukafangha
   github: Etando
   institution: University of KwaZulu-Natal
@@ -72,6 +63,16 @@
   email: etta5013@gmail.com
   orcid: 0000-0001-5678-4121
   joined: 2026-11-21
+
+- name: AYODEJI Faremi
+  github: Ayodeji-29
+  institution: Redeemer’s university
+  interests: Population and evolutionary genetics, Genomics, Transcriptomics / RNA-Seq, Metagenomics / microbiome, Pathogen genomics / genomic surveillance, Variant analysis / WGS / WES, Cancer genomics, Biomarkers
+  stage: MSc holder
+  title: Laboratory scientist
+  location: Ede
+  email: faremi17793@run.edu.ng
+  twitter: ayodejifaremi29
 
 - name: Chinyere John-Nnah
   github: Chinyereee
@@ -146,6 +147,17 @@
   orcid: 0009-0000-6557-5145
   linkedin: ridhwanopeyemi
   joined: 2026-11-21
+
+- name: Busayo Tofio
+  github: bgoldbusayo
+  institution: Redeemer's University
+  interests: Metagenomics / microbiome, Genomics, Antimicrobial resistance (AMR), Cancer genomics, Variant analysis / WGS / WES
+  stage: MSc holder
+  title: Laboratory scientist
+  location: Osun state, NIgeria
+  email: tofiobusayo17@gmail.com
+  orcid: 0009-0007-5053-1597
+  joined: 2026-12-02
 
 - name: Michael Chidebelu Ugwueze
   github: Mickomick
