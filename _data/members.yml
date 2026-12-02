@@ -53,6 +53,14 @@
   twitter: babasaraky
   joined: 2016-01-01
 
+- name: Ofonime Augustine
+  github: fonzy1-glitch
+  institution: University of uyo
+  interests: Transcriptomics / RNA-Seq, Single-cell analysis, Structural bioinformatics / molecular docking, Clinical bioinformatics, Machine learning / AI in biology, Workflows (Nextflow / Snakemake / Galaxy), Programming (R / Python / Unix), Plant and agricultural genomics
+  stage: Undergraduate student
+  location: Uyo, Nigeria
+  joined: 2026-12-02
+
 - name: Etando Ayukafangha
   github: Etando
   institution: University of KwaZulu-Natal
