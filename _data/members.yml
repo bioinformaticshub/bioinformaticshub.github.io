@@ -53,6 +53,14 @@
   twitter: babasaraky
   joined: 2016-01-01
 
+- name: Ofonime Augustine
+  github: fonzy1-glitch
+  institution: University of uyo
+  interests: Transcriptomics / RNA-Seq, Single-cell analysis, Structural bioinformatics / molecular docking, Clinical bioinformatics, Machine learning / AI in biology, Workflows (Nextflow / Snakemake / Galaxy), Programming (R / Python / Unix), Plant and agricultural genomics
+  stage: Undergraduate student
+  location: Uyo, Nigeria
+  joined: 2026-12-02
+
 - name: Etando Ayukafangha
   github: Etando
   institution: University of KwaZulu-Natal
@@ -158,6 +166,17 @@
   orcid: 0009-0000-6557-5145
   linkedin: ridhwanopeyemi
   joined: 2026-11-21
+
+- name: Busayo Tofio
+  github: bgoldbusayo
+  institution: Redeemer's University
+  interests: Metagenomics / microbiome, Genomics, Antimicrobial resistance (AMR), Cancer genomics, Variant analysis / WGS / WES
+  stage: MSc holder
+  title: Laboratory scientist
+  location: Osun state, NIgeria
+  email: tofiobusayo17@gmail.com
+  orcid: 0009-0007-5053-1597
+  joined: 2026-12-02
 
 - name: Michael Chidebelu Ugwueze
   github: Mickomick
