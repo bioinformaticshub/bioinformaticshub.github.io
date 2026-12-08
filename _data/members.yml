@@ -72,6 +72,15 @@
   orcid: 0000-0001-5678-4121
   joined: 2026-11-21
 
+- name: Izam Emmanuel David
+  github: emmanuelizam
+  institution: Federal University Wukari, Taraba
+  interests: Cancer genomics, Transcriptomics / RNA-Seq, Drug discovery / cheminformatics, Clinical bioinformatics, Antimicrobial resistance (AMR), phylogenetics
+  stage: Other
+  location: Wukari, Nigeria.
+  email: izam@fuwukari.edu.ng
+  joined: 2026-12-08
+
 - name: AYODEJI Faremi
   github: Ayodeji-29
   institution: Redeemer’s university
