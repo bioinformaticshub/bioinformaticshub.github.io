@@ -72,16 +72,14 @@
   orcid: 0000-0001-5678-4121
   joined: 2026-11-21
 
-- name: Paul Promise Chibuike
-  github: Godspromises
-  institution: Michael Okpara University of Agriculture Umudike
-  interests: Genomics, Drug discovery / cheminformatics, Single-cell analysis, Cancer genomics
-  stage: MSc student
-  title: Research assistant
-  location: Umudike, Nigeria
-  email: paulpromise71@gmail.com
-  linkedin: promise-chibuike-paul-255228224
-  joined: 2026-12-25
+- name: Izam Emmanuel David
+  github: emmanuelizam
+  institution: Federal University Wukari, Taraba
+  interests: Cancer genomics, Transcriptomics / RNA-Seq, Drug discovery / cheminformatics, Clinical bioinformatics, Antimicrobial resistance (AMR), phylogenetics
+  stage: Other
+  location: Wukari, Nigeria.
+  email: izam@fuwukari.edu.ng
+  joined: 2026-12-08
 
 - name: AYODEJI Faremi
   github: Ayodeji-29
